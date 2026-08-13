@@ -7,7 +7,7 @@ An AI-powered research agent that searches the web, evaluates source quality, an
 
 ## 🚀 Live Demo
 
-[Open AI Research Agent](ai-research-agent-production-4d12.up.railway.app)
+[Open AI Research Agent](https://ai-research-agent-production-4d12.up.railway.app)
 
 
 ## 🚀 Features
